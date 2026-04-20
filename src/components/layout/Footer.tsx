@@ -10,7 +10,7 @@ export default function Footer() {
       style={{
         background: "#ffffff",
         borderTop: "1px solid #f5f5f5",
-        padding: "clamp(60px, 8vw, 80px) 0 clamp(30px, 5vw, 50px)",
+        padding: "24px 0",
       }}
     >
       <div className="container-app">
@@ -91,7 +91,7 @@ export default function Footer() {
               href="https://flymediatech.com" 
               target="_blank" 
               rel="noopener noreferrer" 
-              style={{ color: "#0026ffff", textDecoration: "underline", textUnderlineOffset: "4px" }}
+              style={{ color: "#000000", textDecoration: "none", textUnderlineOffset: "4px", fontWeight: 700 }}
             >
               Fly Media Technology
             </a>
@@ -104,11 +104,11 @@ export default function Footer() {
           display: grid;
           grid-template-columns: 1.5fr 1fr 1fr 1fr;
           gap: 60px;
-          margin-bottom: 80px;
+          margin-bottom: 40px;
         }
         .footer-bottom {
           border-top: 1px solid #f5f5f5;
-          padding-top: 40px;
+          padding-top: 24px;
           display: flex;
           justify-content: space-between;
           align-items: center;
