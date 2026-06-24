@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<<<<<<< HEAD
 <url><loc>http://aionluxury.in</loc><lastmod>2026-05-20T12:07:49.244Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>http://aionluxury.in/account</loc><lastmod>2026-05-20T12:07:49.244Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>http://aionluxury.in/admin</loc><lastmod>2026-05-20T12:07:49.244Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -37,4 +38,29 @@
 <url><loc>http://aionluxury.in/categories/thermal-kids</loc><lastmod>2026-05-20T12:07:49.573Z</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>http://aionluxury.in/categories/thermal-men</loc><lastmod>2026-05-20T12:07:49.573Z</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>http://aionluxury.in/categories/thermal-women</loc><lastmod>2026-05-20T12:07:49.573Z</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+=======
+<url><loc>http://localhost:3000</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/account</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/admin</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/cart</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/categories</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/checkout</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/checkout/failed</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/checkout/success</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/contact</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/faq</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/forgot-password</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/help</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/login</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/logout</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/ourstory</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/privacy</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/register</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/returns</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/shipping-policy</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/terms</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/track</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/verify-otp</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>http://localhost:3000/wishlist</loc><lastmod>2026-06-24T09:52:56.776Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+>>>>>>> ee029ae6d1357165ff1b2bb264b0de362c87dc49
 </urlset>
